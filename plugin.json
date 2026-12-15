@@ -1,0 +1,29 @@
+{
+  "slug": "MetchaIterum",
+  "name": "Metcha Iterum",
+  "version": "2.0.0",
+  "license": "GPL-3.0-or-later",
+  "brand": "Metcha",
+  "author": "Pablo",
+  "authorEmail": "",
+  "authorUrl": "",
+  "pluginUrl": "https://github.com/inforlk/Metcha-Iterum",
+  "manualUrl": "https://github.com/inforlk/Metcha-Iterum",
+  "sourceUrl": "https://github.com/inforlk/Metcha-Iterum",
+  "donateUrl": "",
+  "changelogUrl": "https://github.com/inforlk/Metcha-Iterum/releases",
+  "modules": [
+    {
+      "slug": "MetchaIterum",
+      "name": "Metcha Iterum",
+      "description": "Aggressive sawtooth percussion and drone voice: Skin, Liquid and Metal engines with Smash, Saw Mod, Profundity, tracking LPF and Bash envelope routing",
+      "tags": [
+        "Drum",
+        "Oscillator",
+        "Synth voice",
+        "Distortion",
+        "Polyphonic"
+      ]
+    }
+  ]
+}

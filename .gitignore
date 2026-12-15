@@ -1,0 +1,10 @@
+build/
+dist/
+dep/
+*.so
+*.dll
+*.dylib
+tests/test_iterum
+tests/render_demo
+tests/bench_iterum
+tools/__pycache__/
