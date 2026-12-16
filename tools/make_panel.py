@@ -17,7 +17,7 @@ def panel():
     o = [f'<rect width="{W}" height="{H}" fill="{BG}"/>',
          f'<path fill="{WHITE}" fill-rule="evenodd" d="{" ".join(T["white"])}"/>']
     ML.out.clear()
-    ML.text("ITERUM", W / 2, 9.0, 7.4, track=0.9, weight=1.25, fill=WHITE)
+    ML.text("ITERUM", W / 2, 7.6, 6.0, track=0.73, weight=1.25, fill=WHITE)
     return "".join(o + ML.out)
 
 def hexpts(c, R):
