@@ -1,5 +1,5 @@
 """Genera res/preview.png: el panel con mandos (en las posiciones del patch
-Iterum Basic), jacks, tornillos y luces encendidas. Uso: python3 tools/make_preview.py"""
+Iterum Basic), jacks y luces encendidas. Uso: python3 tools/make_preview.py"""
 import os, re, subprocess, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
@@ -36,9 +36,6 @@ for k, (x, y) in P.items():
     elif k.endswith(("_INPUT", "_OUTPUT")):
         sz, j = C('IterumJack')
         out.append('<g transform="translate(%.3f,%.3f)">%s</g>' % (x - sz / 2, y - sz / 2, j))
-for x, y in ((7.62, 3.0), (43.18, 3.0), (7.62, 125.5), (43.18, 125.5)):
-    out.append('<circle cx="%s" cy="%s" r="1.6" fill="#2a2a2a"/><circle cx="%s" cy="%s" r="1.3" fill="#3c3c3c"/>'
-               '<path d="M%s,%s h1.6 M%s,%s v1.6" stroke="#111" stroke-width="0.35"/>' % (x, y, x, y, x - 0.8, y, x, y - 0.8))
 svg = ('<svg xmlns="http://www.w3.org/2000/svg" width="50.8mm" height="128.5mm" viewBox="0 0 50.8 128.5">%s</svg>' % "".join(out))
 tmp = os.path.join(HERE, '_preview.svg')
 open(tmp, 'w').write(svg)

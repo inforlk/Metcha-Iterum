@@ -224,10 +224,6 @@ struct MetchaIterumWidget : ModuleWidget {
 		using M = MetchaIterum;
 		setPanel(createPanel(asset::plugin(pluginInstance, "res/MetchaIterum.svg")));
 
-		addChild(createWidget<ScrewBlack>(Vec(RACK_GRID_WIDTH, 0)));
-		addChild(createWidget<ScrewBlack>(Vec(box.size.x - 2 * RACK_GRID_WIDTH, 0)));
-		addChild(createWidget<ScrewBlack>(Vec(RACK_GRID_WIDTH, RACK_GRID_HEIGHT - RACK_GRID_WIDTH)));
-		addChild(createWidget<ScrewBlack>(Vec(box.size.x - 2 * RACK_GRID_WIDTH, RACK_GRID_HEIGHT - RACK_GRID_WIDTH)));
 
 		addParam(createParamCentered<IterumKnob>(mmv(L::PITCH_PARAM), module, M::PITCH_PARAM));
 		addParam(createParamCentered<IterumKnob>(mmv(L::ENV_PARAM), module, M::ENV_PARAM));
